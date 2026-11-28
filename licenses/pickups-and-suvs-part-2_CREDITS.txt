@@ -1,0 +1,17 @@
+Credit lines for Pickups and SUVs (CC BY 4.0). Copy the lines for the models you use.
+
+"Crew Cab Pickup" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Work Pickup" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Extended Cab Pickup" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Trail Pickup" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Canopy Pickup" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Sport Pickup" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Camper Pickup" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Three-Row SUV" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Coupe SUV" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Family SUV" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Rugged SUV" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Compact Crossover" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+
+If you use the whole pack, one line is enough:
+"Pickups and SUVs" by vinish.dev (https://vinish.dev/free-3d-models/pickups-and-suvs/), CC BY 4.0

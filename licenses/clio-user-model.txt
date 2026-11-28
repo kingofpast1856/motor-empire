@@ -1,0 +1,3 @@
+Low Poly Style Car - Renault Clio 1995
+Source: user-supplied low-poly_style_car_renault_clio_1995.glb, Sketchfab model (CatMark per earlier source information).
+Adaptation: rig baked into independent rigid parts, material colors baked to vertices, scale normalized. Original license/creator URL must be verified before public redistribution. User-supplied GLB does not include verified license text.

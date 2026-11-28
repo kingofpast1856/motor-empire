@@ -1,0 +1,5 @@
+Vinish.Dev — Vinish Kapoor, https://vinish.dev/free-3d-models
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Sources: /car-parts, /gears-and-machine-parts, /pumps-and-compressors, /engines, /garage-equipment, /hand-tools, /power-tools, /computers, /phones-and-tablets, /trucks, /character-animations (all relative to https://vinish.dev/free-3d-models).
+Models modified for the game: material groups combined, texture colors baked/sampled, geometry clustered/simplified, normals quantized; character runtime copy has no skeletal animation. Original animation files retained. Archive license and credit files retained where provided. Individual loose files and 24-part zip did not include their own license files; attribution is based on identified source pages.
+Grab3D, Cozy Car Parts & Garage Kit, https://grab3d.com/kits/cozy-car-parts/ — CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ ; geometry/appearance optimized for game.
